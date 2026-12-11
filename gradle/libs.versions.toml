@@ -12,7 +12,7 @@
 jetbrains-annotations = "26.1.0"
 flatlaf = "3.8"
 darklaf = "3.1.1"
-classgraph = "4.8.200"
+classgraph = "4.8.201"
 
 radiance-animation = "9.0.0"
 
@@ -21,19 +21,19 @@ fastutil = "8.5.19"
 
 jmc-flightrecorder = "9.1.2"
 
-junit-jupiter = "5.14.4"
+junit-jupiter = "5.14.5"
 assertj = "3.27.7"
-mockito = "5.24.0"
+mockito = "5.25.0"
 
 # Used for SVG export
 batik = "1.20"
 
-eclipse-swt = "3.135.0"
-eclipse-jface = "3.40.0"
-eclipse-ui-forms = "3.14.200"
+eclipse-swt = "3.136.0"
+eclipse-jface = "3.41.0"
+eclipse-ui-forms = "3.14.300"
 
 # Kotlin
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlin-coroutines = "1.11.0"
 
 # Gradle plugins
@@ -42,7 +42,7 @@ test-logger = "4.0.0"
 # Hold onto 0.8.0 for now due to imcompatibility with 2.2.0 kotlin metadata,
 # see https://github.com/JavierSegoviaCordoba/semver-gradle-plugin/issues/205
 semver = "0.9.0"
-license-report = "3.1.5"
+license-report = "3.1.6"
 nmcp = "1.6.2"
 
 [libraries]
